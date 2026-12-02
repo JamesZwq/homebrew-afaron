@@ -1,6 +1,7 @@
 # Afaron for Mac: https://afaron.com (the app updates itself after this; Homebrew knows that).
-# Written by scripts/publish-homebrew.mjs at each release.
-cask "afaron" do
+# Written by scripts/publish-homebrew.mjs at each release. (Not named "afaron": a cask of the formula's name
+# makes Homebrew on Linux refuse `brew upgrade afaron` and `brew uninstall afaron`, as it is from a tap of its own.)
+cask "afaron-app" do
   version "0.1.19"
   sha256 "a9250637ab9776582a7cdee39ad5213c2b091581f8beac9b6561e52ecbb1c717"
 
