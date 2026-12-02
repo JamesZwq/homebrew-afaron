@@ -3,22 +3,21 @@
 class Afaron < Formula
   desc "Your phone and the Claude Code and Codex agents on your own computer"
   homepage "https://afaron.com"
-  version "0.1.19.1"
+  version "0.1.19.2"
   license :cannot_represent
 
   on_linux do
     on_intel do
-      url "https://relay.wenqian.dev/v1/release/afaron-0.1.19.1-linux-x64.tar.gz"
-      sha256 "920286b0034298ed51ea6f1700fc52155dcbf5d9a93f39a4b22ac92bbaaa6d49"
+      url "https://relay.wenqian.dev/v1/release/afaron-0.1.19.2-linux-x64.tar.gz"
+      sha256 "7b73fb485a962f42f65b41b0f57de7af4a05fc8424e451a89ab6d37398e2ef16"
     end
     on_arm do
-      url "https://relay.wenqian.dev/v1/release/afaron-0.1.19.1-linux-arm64.tar.gz"
-      sha256 "bfd5e67d78d5bbbb178bc195debd59d5f6b13b883a1d0f1cd7aef289a8c4128e"
+      url "https://relay.wenqian.dev/v1/release/afaron-0.1.19.2-linux-arm64.tar.gz"
+      sha256 "0165b110a5b8fc661650031ecc60c91881577b0d139b587a7cbe8ad400b3c9f7"
     end
   end
 
   depends_on :linux
-  depends_on "tmux"
 
   def install
     libexec.install Dir["*"]
