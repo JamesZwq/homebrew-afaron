@@ -3,17 +3,17 @@
 class Afaron < Formula
   desc "Your phone and the Claude Code and Codex agents on your own computer"
   homepage "https://afaron.com"
-  version "0.1.19.2"
+  version "0.1.20"
   license :cannot_represent
 
   on_linux do
     on_intel do
-      url "https://relay.wenqian.dev/v1/release/afaron-0.1.19.2-linux-x64.tar.gz"
-      sha256 "7b73fb485a962f42f65b41b0f57de7af4a05fc8424e451a89ab6d37398e2ef16"
+      url "https://relay.wenqian.dev/v1/release/afaron-0.1.20-linux-x64.tar.gz"
+      sha256 "a83fa004c0f7543946aecf7691f67380360dbfde1b22ba56d69347b88ad1dbf9"
     end
     on_arm do
-      url "https://relay.wenqian.dev/v1/release/afaron-0.1.19.2-linux-arm64.tar.gz"
-      sha256 "0165b110a5b8fc661650031ecc60c91881577b0d139b587a7cbe8ad400b3c9f7"
+      url "https://relay.wenqian.dev/v1/release/afaron-0.1.20-linux-arm64.tar.gz"
+      sha256 "b63b0dea68b6f7542966d57b11bfb3bdb97f1f21e4e4a00a524a705bcfba1ae1"
     end
   end
 
