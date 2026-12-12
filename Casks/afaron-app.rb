@@ -2,8 +2,8 @@
 # Written by scripts/publish-homebrew.mjs at each release. (Not named "afaron": a cask of the formula's name
 # makes Homebrew on Linux refuse `brew upgrade afaron` and `brew uninstall afaron`, as it is from a tap of its own.)
 cask "afaron-app" do
-  version "0.1.21"
-  sha256 "990332546a35405a3a3830440789ab698cc2b90f84f369fecefb2d5de7a88806"
+  version "0.1.22"
+  sha256 "ae56f34f07960156e072224f1e0626b51537d377ea6140fe8a09f79d5bf6bef5"
 
   url "https://relay.wenqian.dev/v1/release/webssh-#{version}.dmg"
   name "Afaron"
